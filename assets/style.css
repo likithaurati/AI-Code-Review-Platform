@@ -1,0 +1,71 @@
+
+/* Main Background */
+.stApp {
+    background: linear-gradient(135deg, #0b1020, #17133a, #101c38);
+    color: #f8fafc;
+}
+
+/* Main Content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1200px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #c4b5fd !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraphs */
+p, label, .stMarkdown {
+    color: #e2e8f0;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: white;
+    border: 1px solid #8b5cf6;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg, #6d28d9, #1d4ed8);
+    border: 1px solid #c4b5fd;
+    transform: translateY(-2px);
+}
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* Input Areas */
+textarea, input {
+    border-radius: 10px !important;
+}
+
+
+/* Dark Info Cards */
+[data-testid="stAlert"] {
+    background: linear-gradient(135deg, #211c4a, #172554) !important;
+    border: 1px solid #5145a5 !important;
+    border-radius: 15px !important;
+}
+
+[data-testid="stAlert"] p {
+    color: #ffffff !important;
+}
+
+/* Card Text */
+[data-testid="stAlert"] strong {
+    color: #c4b5fd !important;
+}
